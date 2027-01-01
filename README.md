@@ -14,7 +14,7 @@
 
 ## About Me
 
-- I'm **Hafiz Muhammad Haider Ali**, an **AI Engineer** at **AI Instant Labs**.
+- I'm **Hafiz Muhammad Haider Ali**, an **Junior AI Engineer** at **AI Instant Labs**.
 - I'm a final-semester **BS Artificial Intelligence** student at **Superior University, Lahore**, graduating in **June 2027**.
 - I build LLM agents, machine learning models, and real-time computer vision, and I deploy them as live web apps.
 - I test every model on held-out data and compare it with a simple baseline, so the results are honest.
