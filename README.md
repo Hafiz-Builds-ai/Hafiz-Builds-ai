@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/autopilot-banner.jpg" alt="Hafiz Muhammad Haider Ali, AI Engineer: computer vision and real-time ML" width="100%" />
+<a href="https://github.com/Hafiz-Builds-ai"><img src="./assets/autopilot-3d.gif" alt="Hafiz Muhammad Haider Ali, AI Engineer: computer vision and real-time ML" width="100%" /></a>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=45&lines=AI+Engineer+%C2%B7+ML+Engineer;Camera-only+perception+%26+depth;LLM+agents+with+LangChain;Computer+vision+%26+real-time+ML;Shipping+models+to+production" alt="AI Engineer and ML Engineer. LLM agents with LangChain. Computer vision and real-time ML. Shipping models to production." />
 
