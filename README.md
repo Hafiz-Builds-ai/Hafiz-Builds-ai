@@ -101,6 +101,14 @@
 
 <div align="center">
 
+## My GitHub activity in 3D
+
+<div align="center">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution skyline, updated daily" width="100%" />
+</div>
+
+---
+
 ## Let's Connect
 
 Open to **AI Engineer** and **Machine Learning Engineer** roles.
