@@ -1,7 +1,7 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:123C69,100:1F6FEB&height=210&section=header&text=Hafiz%20Muhammad%20Haider%20Ali&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20BS%20Artificial%20Intelligence%20%40%20Superior%20University&descSize=16&descAlignY=56" alt="Hafiz Muhammad Haider Ali - AI Engineer, BS Artificial Intelligence at Superior University" width="100%" />
+<img src="./assets/autopilot-banner.jpg" alt="Hafiz Muhammad Haider Ali, AI Engineer: computer vision and real-time ML" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=45&lines=AI+Engineer+%C2%B7+ML+Engineer;LLM+agents+with+LangChain;Computer+vision+%26+real-time+ML;Shipping+models+to+production" alt="AI Engineer and ML Engineer. LLM agents with LangChain. Computer vision and real-time ML. Shipping models to production." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=45&lines=AI+Engineer+%C2%B7+ML+Engineer;Camera-only+perception+%26+depth;LLM+agents+with+LangChain;Computer+vision+%26+real-time+ML;Shipping+models+to+production" alt="AI Engineer and ML Engineer. LLM agents with LangChain. Computer vision and real-time ML. Shipping models to production." />
 
 <br>
 
@@ -14,7 +14,7 @@
 
 ## About Me
 
-- I'm **Hafiz Muhammad Haider Ali**, an **Junior AI Engineer** at **AI Instant Labs**.
+- I'm **Hafiz Muhammad Haider Ali**, a **Junior AI Engineer** at **AI Instant Labs**.
 - I'm a final-semester **BS Artificial Intelligence** student at **Superior University, Lahore**, graduating in **June 2027**.
 - I build LLM agents, machine learning models, and real-time computer vision, and I deploy them as live web apps.
 - I test every model on held-out data and compare it with a simple baseline, so the results are honest.
