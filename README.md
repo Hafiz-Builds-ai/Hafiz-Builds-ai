@@ -24,16 +24,36 @@
 
 ## Featured Projects
 
-Most of my projects live on my main projects account, [@Haider7800](https://github.com/Haider7800).
+<table>
+  <tr>
+    <td width="48%" valign="middle">
+      <a href="https://github.com/Hafiz-Builds-ai/elderguard-fall-inactivity-alert"><img src="https://raw.githubusercontent.com/Hafiz-Builds-ai/elderguard-fall-inactivity-alert/main/docs/demo.gif" alt="ElderGuard camera demo detecting a fall" width="100%" /></a><br />
+      <sub>Demo uses AI-generated and stock test footage.</sub>
+    </td>
+    <td width="52%" valign="middle">
+      <h3>ElderGuard</h3>
+      <p>Real-time fall and inactivity alarm from a camera, using YOLOv8 and ByteTrack, running on CPU.</p>
+      <p><b>0.915 mAP50</b> on 2,632 held-out test images; full pipeline <b>34–43 FPS on CPU</b>.</p>
+      <p><a href="https://github.com/Hafiz-Builds-ai/elderguard-fall-inactivity-alert">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>DepthDoubt AI · AI Research Lab</h3>
+      <a href="https://github.com/Hafiz-Builds-ai/ai-research-lab/tree/main/2026-12-30-depthdoubt-ai"><img src="https://raw.githubusercontent.com/Hafiz-Builds-ai/ai-research-lab/main/2026-12-30-depthdoubt-ai/depthdoubt-ai.png" alt="DepthDoubt AI camera-only vehicle distance and uncertainty on a KITTI frame" width="100%" /></a>
+      <p><b>DepthDoubt AI</b> estimates vehicle distance from a single camera and flags when it is unsure. It runs in the browser with ONNX Runtime Web. On 1,036 matched vehicles in clean KITTI frames, overall error was <b>4.757 m</b> vs <b>5.123 m</b> for a fixed ground-plane baseline (that baseline is still better at close range).</p>
+      <p><sub>AI Research Lab: small, reproducible experiments in LLMs, AI agents, and computer vision, each with its measured results.</sub></p>
+      <p><a href="https://github.com/Hafiz-Builds-ai/ai-research-lab/tree/main/2026-12-30-depthdoubt-ai">DepthDoubt AI</a> · <a href="https://github.com/Hafiz-Builds-ai/ai-research-lab">Code</a></p>
+    </td>
+  </tr>
+</table>
 
 | Project | What it does | Real result | Links |
 | :--- | :--- | :--- | :--- |
-| **FareRadar Pakistan** | Domestic flight fare dashboard with a 6-tool LangChain agent and a fare prediction model | Gradient boosting MAE **PKR 4,775** vs median baseline **PKR 15,263** on 52 held-out fares | [Live](https://fareradar-pakistan.vercel.app) · [Code](https://github.com/Haider7800/fareradar-pakistan) |
-| **ElderGuard** | Real-time fall and inactivity alarm from a camera, using YOLOv8 and ByteTrack, running on CPU | **0.915 mAP50** on 2,632 held-out test images; full pipeline **34–43 FPS on CPU** | [Code](https://github.com/Haider7800/elderguard-fall-inactivity-alert) |
-| **Lahore Air Quality Watch** | PM2.5 from 507 OpenAQ monitors in 77 Pakistani places, with a day-ahead forecast | Day-ahead MAE **54.1 µg/m³** vs **61.0** for persistence, on 4,953 held-out hours | [Live](https://lahore-air-quality-watch.vercel.app) · [Code](https://github.com/Haider7800/lahore-air-quality-watch) |
-| **Roman Urdu Sentiment** | Positive, Neutral, or Negative for Roman Urdu text, with confidence and word explanations | **65.2%** accuracy vs **43.2%** for a majority baseline, on 3,882 held-out sentences | [Live](https://roman-urdu-sentiment-ruby.vercel.app) · [Code](https://github.com/Haider7800/roman-urdu-sentiment) |
-| **Price Ledger Pakistan** | Weekly crop and food prices by city from PBS and WFP data, with spike flags and a forecast check | On held-out weeks, the simple "last price" baseline beat the other forecasts, and the README says so | [Live](https://pakistan-price-tracker.vercel.app) · [Code](https://github.com/Haider7800/pakistan-price-tracker) |
-| **AI Research Lab** | Small, reproducible experiments in LLMs, AI agents, and computer vision, each with its measured results | Includes DepthDoubt AI, a live camera-only distance estimate that flags when it is unsure | [Code](https://github.com/Haider7800/ai-research-lab) |
+| **FareRadar Pakistan**<br /><br /><a href="https://github.com/Hafiz-Builds-ai/fareradar-pakistan"><img src="https://raw.githubusercontent.com/Hafiz-Builds-ai/fareradar-pakistan/main/docs/ui-home.png" alt="FareRadar Pakistan home page" width="180" /></a> | Domestic flight fare dashboard with a 6-tool LangChain agent and a fare prediction model | Gradient boosting MAE **PKR 4,775** vs median baseline **PKR 15,263** on 52 held-out fares | [Live](https://fareradar-pakistan.vercel.app) · [Code](https://github.com/Hafiz-Builds-ai/fareradar-pakistan) |
+| **Lahore Air Quality Watch**<br /><br /><a href="https://github.com/Hafiz-Builds-ai/lahore-air-quality-watch"><img src="https://raw.githubusercontent.com/Hafiz-Builds-ai/lahore-air-quality-watch/main/docs/home.png" alt="Lahore Air Quality Watch dashboard" width="180" /></a> | PM2.5 from 507 OpenAQ monitors in 77 Pakistani places, with a day-ahead forecast | Day-ahead MAE **54.1 µg/m³** vs **61.0** for persistence, on 4,953 held-out hours | [Live](https://lahore-air-quality-watch.vercel.app) · [Code](https://github.com/Hafiz-Builds-ai/lahore-air-quality-watch) |
+| **Roman Urdu Sentiment**<br /><br /><a href="https://github.com/Hafiz-Builds-ai/roman-urdu-sentiment"><img src="https://raw.githubusercontent.com/Hafiz-Builds-ai/roman-urdu-sentiment/main/docs/demo.png" alt="Roman Urdu Sentiment demo" width="180" /></a> | Positive, Neutral, or Negative for Roman Urdu text, with confidence and word explanations | **65.2%** accuracy vs **43.2%** for a majority baseline, on 3,882 held-out sentences | [Live](https://roman-urdu-sentiment-ruby.vercel.app) · [Code](https://github.com/Hafiz-Builds-ai/roman-urdu-sentiment) |
+| **Price Ledger Pakistan**<br /><br /><a href="https://github.com/Hafiz-Builds-ai/pakistan-price-tracker"><img src="https://raw.githubusercontent.com/Hafiz-Builds-ai/pakistan-price-tracker/main/docs/overview.png" alt="Price Ledger Pakistan overview" width="120" /></a> | Weekly crop and food prices by city from PBS and WFP data, with spike flags and a forecast check | On held-out weeks, the simple "last price" baseline beat the other forecasts, and the README says so | [Live](https://pakistan-price-tracker.vercel.app) · [Code](https://github.com/Hafiz-Builds-ai/pakistan-price-tracker) |
 
 ---
 
